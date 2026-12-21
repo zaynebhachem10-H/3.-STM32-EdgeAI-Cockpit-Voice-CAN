@@ -1,9 +1,9 @@
 # Edge AI In-Cabin Voice Assistant with CAN Bus Integration on STM32
-
 ![Platform](https://shields.io)
 ![RTOS](https://shields.io)
 ![AI](https://shields.io)
 ![Bus](https://shields.io)
+
 
 An autonomous, offline **Software-Defined Vehicle (SDV)** cockpit voice-command prototype built on the **STM32F407VGT6** (ARM Cortex-M4F @ 168 MHz). The system processes live acoustic signals locally via Edge AI, transmits validated commands over an automotive **CAN Bus** (simulated in hardware Loopback mode), and actuates vehicle body functions without any cloud dependency.
 
