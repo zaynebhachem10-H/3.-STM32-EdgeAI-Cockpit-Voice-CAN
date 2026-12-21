@@ -1,0 +1,11 @@
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+.settings/
+.mxproject
